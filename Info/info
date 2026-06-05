@@ -1,0 +1,23 @@
+Why use an obfuscator?
+Code Security: Prevents reverse engineering and unauthorized modifications.
+Intellectual Property Protection: Safeguards proprietary algorithms and business logic.
+Anti-Tampering: Makes it harder for attackers to modify or exploit your software.
+Reduced Readability: Converts code into an obscure format while keeping it functional.
+License Enforcement: Helps deter unauthorized use of software.
+If you're distributing your software and want to maintain control over its integrity, using an obfuscator is a smart choice.
+
+Is this safe to use?
+Yes, this obfuscator is designed to transform your code without altering its functionality. It does not store, transmit, or share your code in any way. Everything happens securely on the server.
+
+However, obfuscation is not a foolproof security measure. The obfuscation process is handled securely using Prometheus Lua Obfuscator, a widely trusted open-source tool licensed under the GNU AGPL-3.0.
+
+➡ GitHub Repository | ➡ GNU AGPL-3.0 License Details
+
+Whats the cost?
+This is a completely free Lua obfuscator. No hidden fees, no premium features, no limitations. No catch at all!
+
+Terms of Use
+Privacy
+Guidelines
+Notifications
+Help
